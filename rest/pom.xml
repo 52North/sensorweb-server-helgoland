@@ -130,7 +130,7 @@
             <groupId>jakarta.platform</groupId>
             <artifactId>jakarta.jakartaee-api</artifactId>
             <scope>test</scope>
-      <version>10.0.0</version>
+      <version>11.0.0</version>
         </dependency>
     </dependencies>
     
